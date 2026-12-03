@@ -1,9 +1,8 @@
 ORCAS.PT LAST INCIDENTS
-Gen 2026-12-02 0139Z  n=2/20
+Gen 2026-12-03 0637Z  n=1/20
 Filter last 7d
 A=Attack S=Sighting  time=local
 
 30Nov 0910 A 38 52.8N 010 10.8W W of Farol do Cabo da Roca (PT)
-25Nov 0545 A 39 46.9N 009 09.0W W of Farol do Penedo da Saud~ (PT)
 
 src orcas.pt - verify, report yours
