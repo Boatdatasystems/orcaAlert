@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="orcas_winlink.py" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>Orca incidents (orcas.pt) 2026-12-04</name>
+    <name>Orca incidents (orcas.pt) 2026-12-05</name>
     <desc>1 incidents, last 7 days. Source: orcas.pt</desc>
-    <time>2026-12-04T20:29:45Z</time>
+    <time>2026-12-05T06:46:30Z</time>
   </metadata>
   <wpt lat="38.88067" lon="-10.18067">
     <time>2026-11-30T09:10:00Z</time>
