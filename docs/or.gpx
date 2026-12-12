@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="orcas_winlink.py" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>Orca incidents (orcas.pt) 2026-12-11</name>
-    <desc>0 incidents, last 7 days. Source: orcas.pt</desc>
-    <time>2026-12-11T08:59:40Z</time>
+    <name>Orca incidents (orcas.pt) 2026-12-12</name>
+    <desc>1 incidents, last 7 days. Source: orcas.pt</desc>
+    <time>2026-12-12T05:27:46Z</time>
   </metadata>
+  <wpt lat="39.45667" lon="-9.34167">
+    <time>2026-12-11T17:20:00Z</time>
+    <name>ORCA A 11Dec 1720</name>
+    <desc>Attack 11/12/2026 17:20 local (1720Z) - N of Marina da Ribeira (PT)</desc>
+    <sym>xmred</sym>
+    <type>Attack</type>
+  </wpt>
 </gpx>
