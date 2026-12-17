@@ -1,5 +1,5 @@
 ORCAS.PT LAST INCIDENTS
-Gen 2026-12-17 0507Z  n=1/20
+Gen 2026-12-17 1238Z  n=1/20
 Filter last 7d
 A=Attack S=Sighting  time=local
 
